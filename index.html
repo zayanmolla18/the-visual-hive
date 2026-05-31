@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>The Visual Hive</title>
+
+    <!-- Font Awesome Icons -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #ffffff;
+            color: #1e3a5f;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 45px;
+            margin-right: 10px;
+        }
+
+        .logo h1 {
+            font-size: 20px;
+            margin: 0;
+            color: #1e3a5f;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #1e3a5f;
+            font-weight: 500;
+        }
+
+        .hero {
+            padding: 100px 60px;
+            max-width: 800px;
+        }
+
+        .hero h2 {
+            font-size: 55px;
+            margin-bottom: 20px;
+            color: #1e3a5f;
+        }
+
+        .hero span {
+            color: #f4b400;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 30px;
+            background: #f4b400;
+            color: #1e3a5f;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 80px 60px;
+        }
+
+        .section h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #1e3a5f;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            background: #f4b400;
+            color: #1e3a5f;
+            transform: translateY(-5px);
+        }
+
+        .portfolio {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .portfolio img {
+            width: 30%;
+            border-radius: 10px;
+            border: 3px solid #1e3a5f;
+        }
+
+        /* Contact Form */
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-form input {
+            padding: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .contact-form button {
+            padding: 16px;
+            border: none;
+            background: #f4b400;
+            color: #1e3a5f;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        /* Social Icons */
+
+        .social-icons {
+            text-align: center;
+            padding: 50px 0;
+        }
+
+        .social-icons a {
+            margin: 0 15px;
+            font-size: 28px;
+            color: #1e3a5f;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #f4b400;
+            transform: translateY(-5px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <img src="THE VISUAL HIVE TRANSPARENT BG LOGO.png">
+
+        <h1>The Visual Hive</h1>
+
+    </div>
+
+    <nav>
+
+        <a href="#">Home</a>
+        <a href="#">Work</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>
+        Design that builds <span>powerful brands</span>.
+    </h2>
+
+    <p>
+        Creative graphic design solutions for modern businesses.
+    </p>
+
+    <a href="#" class="btn">Get In Touch</a>
+
+</section>
+
+<section class="section">
+
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">Logo Design</div>
+        <div class="card">Branding</div>
+        <div class="card">Business Card</div>
+        <div class="card">Invitation Card</div>
+
+        <div class="card">Sample Images</div>
+        <div class="card">Bill Design</div>
+        <div class="card">Tag Design</div>
+        <div class="card">Video Editing</div>
+
+        <div class="card">Website Design</div>
+        <div class="card">Facebook & YouTube Cover</div>
+        <div class="card">Instagram Reel Cover</div>
+        <div class="card">Advertisement</div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Our Portfolios</h2>
+
+    <div class="portfolio">
+
+        <img src="N ZAYAN KIDS WEAR LOGO.png">
+        <img src="N ZARIN COLLECTION LOGO.png">
+        <img src="A SAFA GARMENTS LOGO.png">
+
+    </div>
+
+</section>
+
+<!-- Contact Form -->
+
+<section class="section">
+
+    <h2>Contact</h2>
+
+    <form action="https://formsubmit.co/thevisualhivedesigns@gmail.com"
+    method="POST"
+    class="contact-form">
+
+        <input type="text"
+        name="name"
+        placeholder="Your Name"
+        required>
+
+        <input type="email"
+        name="email"
+        placeholder="Your Email"
+        required>
+
+        <input type="text"
+        name="mobile"
+        placeholder="Your Mobile Number"
+        required>
+
+        <input type="text"
+        name="description"
+        placeholder="Describe What You Have To Be Designed"
+        required>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+</section>
+
+<!-- Social Icons -->
+
+<div class="social-icons">
+
+    <h2>Follow Us At</h2>
+
+    
+    <a href="https://instagram.com/thevisualhive_designs" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://facebook.com/The Visual Hive" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://youtube.com/@thevisualhive" target="_blank">
+        <i class="fab fa-youtube"></i>
+    </a>
+
+    <a href="mailto:thevisualhivedesigns@gmail.com">
+        <i class="fas fa-envelope"></i>
+    </a>
+
+</div>
+
+<footer>
+
+    <p>
+        © 2026 The Visual Hive. All rights reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
+
